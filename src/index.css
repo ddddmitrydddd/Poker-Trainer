@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #0d1217;
+    color: #f1f5f9;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom speed-cloth subtle pattern for poker felt */
+.poker-felt-bg {
+  background-color: #0e4730;
+  background-image:
+    radial-gradient(ellipse at 50% 45%, rgba(22, 108, 72, 0.72) 0%, rgba(12, 62, 42, 0.92) 65%, rgba(7, 39, 26, 1) 100%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(255, 255, 255, 0.015) 0px,
+      rgba(255, 255, 255, 0.015) 2px,
+      transparent 2px,
+      transparent 8px
+    );
+}
+
+/* Subtle luxury card back geometric lattice */
+.card-back-pattern {
+  background-color: #13223e;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(217, 160, 56, 0.16) 0%, transparent 65%),
+    repeating-linear-gradient(
+      45deg,
+      rgba(217, 160, 56, 0.18) 0px,
+      rgba(217, 160, 56, 0.18) 1px,
+      transparent 1px,
+      transparent 6px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      rgba(217, 160, 56, 0.18) 0px,
+      rgba(217, 160, 56, 0.18) 1px,
+      transparent 1px,
+      transparent 6px
+    );
+}
+
+/* Custom sleek range slider */
+input[type="range"].poker-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 999px;
+  background: #27323f;
+  outline: none;
+}
+
+input[type="range"].poker-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 2px solid #0d1217;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}
+
+input[type="range"].poker-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #f59e0b;
+  border: 2px solid #0d1217;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5);
+}

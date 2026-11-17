@@ -1,0 +1,6 @@
+{
+  "name": "Hold'em Lab — Tournament Poker Trainer",
+  "description": "No-Limit Texas Hold'em tournament practice app with customizable opponents, scenario card picking, 5-minute blind levels starting at 100/200, and deterministic Chess.com-style post-hand analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
