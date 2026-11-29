@@ -16,8 +16,7 @@ This project provides a platform for users to practice poker concepts, explore d
 
 ## Technologies Used
 
-- **Frontend:** [Add framework / technologies]
-- **Backend:** [Add if applicable]
+- Originally designed and ran on MacOS
 - **AI Integration:** Google Gemini API
 - **Runtime:** Node.js
 - **Package Management:** npm
